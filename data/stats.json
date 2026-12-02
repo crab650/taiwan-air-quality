@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-03 03:09:08",
+  "updated_at": "2026-12-03 04:09:07",
   "summary": {
     "total_stations": 84,
-    "good_count": 16,
-    "moderate_count": 67,
+    "good_count": 18,
+    "moderate_count": 65,
     "unhealthy_sensitive_count": 1,
     "unhealthy_all_count": 0,
     "very_unhealthy_count": 0,
@@ -11,74 +11,81 @@
   },
   "county_averages": [
     {
-      "county": "嘉義市",
-      "average_aqi": 88.0,
+      "county": "金門縣",
+      "average_aqi": 87.0,
       "station_count": 1,
-      "max_aqi": 88,
-      "min_aqi": 88
+      "max_aqi": 87,
+      "min_aqi": 87
     },
     {
-      "county": "雲林縣",
-      "average_aqi": 86.8,
-      "station_count": 4,
-      "max_aqi": 99,
-      "min_aqi": 78
+      "county": "嘉義縣",
+      "average_aqi": 86.0,
+      "station_count": 2,
+      "max_aqi": 90,
+      "min_aqi": 82
+    },
+    {
+      "county": "嘉義市",
+      "average_aqi": 85.0,
+      "station_count": 1,
+      "max_aqi": 85,
+      "min_aqi": 85
     },
     {
       "county": "彰化縣",
-      "average_aqi": 81.6,
+      "average_aqi": 82.2,
       "station_count": 5,
-      "max_aqi": 108,
+      "max_aqi": 112,
       "min_aqi": 67
     },
     {
-      "county": "金門縣",
-      "average_aqi": 78.0,
-      "station_count": 1,
-      "max_aqi": 78,
-      "min_aqi": 78
-    },
-    {
       "county": "臺南市",
-      "average_aqi": 76.4,
+      "average_aqi": 80.4,
       "station_count": 5,
-      "max_aqi": 82,
-      "min_aqi": 70
+      "max_aqi": 88,
+      "min_aqi": 73
     },
     {
       "county": "桃園市",
-      "average_aqi": 76.0,
+      "average_aqi": 76.2,
       "station_count": 6,
-      "max_aqi": 91,
-      "min_aqi": 54
-    },
-    {
-      "county": "高雄市",
-      "average_aqi": 71.1,
-      "station_count": 12,
       "max_aqi": 90,
-      "min_aqi": 60
+      "min_aqi": 55
     },
     {
       "county": "臺中市",
-      "average_aqi": 71.0,
+      "average_aqi": 71.8,
       "station_count": 6,
-      "max_aqi": 87,
+      "max_aqi": 88,
       "min_aqi": 42
     },
     {
+      "county": "高雄市",
+      "average_aqi": 71.0,
+      "station_count": 12,
+      "max_aqi": 91,
+      "min_aqi": 56
+    },
+    {
+      "county": "雲林縣",
+      "average_aqi": 65.2,
+      "station_count": 4,
+      "max_aqi": 98,
+      "min_aqi": 0
+    },
+    {
       "county": "基隆市",
-      "average_aqi": 70.0,
+      "average_aqi": 65.0,
       "station_count": 1,
-      "max_aqi": 70,
-      "min_aqi": 70
+      "max_aqi": 65,
+      "min_aqi": 65
     },
     {
       "county": "新北市",
-      "average_aqi": 67.2,
+      "average_aqi": 62.6,
       "station_count": 12,
-      "max_aqi": 86,
-      "min_aqi": 51
+      "max_aqi": 84,
+      "min_aqi": 0
     },
     {
       "county": "新竹市",
@@ -89,80 +96,73 @@
     },
     {
       "county": "屏東縣",
-      "average_aqi": 59.0,
+      "average_aqi": 57.0,
       "station_count": 5,
       "max_aqi": 83,
       "min_aqi": 30
     },
     {
-      "county": "臺北市",
-      "average_aqi": 58.9,
-      "station_count": 7,
-      "max_aqi": 68,
-      "min_aqi": 49
-    },
-    {
-      "county": "南投縣",
-      "average_aqi": 56.5,
-      "station_count": 4,
-      "max_aqi": 63,
-      "min_aqi": 44
-    },
-    {
       "county": "新竹縣",
-      "average_aqi": 55.5,
+      "average_aqi": 56.0,
       "station_count": 2,
       "max_aqi": 69,
-      "min_aqi": 42
-    },
-    {
-      "county": "苗栗縣",
-      "average_aqi": 51.3,
-      "station_count": 3,
-      "max_aqi": 61,
-      "min_aqi": 45
-    },
-    {
-      "county": "嘉義縣",
-      "average_aqi": 43.5,
-      "station_count": 2,
-      "max_aqi": 87,
-      "min_aqi": 0
-    },
-    {
-      "county": "澎湖縣",
-      "average_aqi": 43.0,
-      "station_count": 1,
-      "max_aqi": 43,
       "min_aqi": 43
     },
     {
-      "county": "連江縣",
-      "average_aqi": 42.0,
+      "county": "臺北市",
+      "average_aqi": 56.0,
+      "station_count": 7,
+      "max_aqi": 63,
+      "min_aqi": 48
+    },
+    {
+      "county": "南投縣",
+      "average_aqi": 55.5,
+      "station_count": 4,
+      "max_aqi": 62,
+      "min_aqi": 44
+    },
+    {
+      "county": "苗栗縣",
+      "average_aqi": 50.7,
+      "station_count": 3,
+      "max_aqi": 57,
+      "min_aqi": 47
+    },
+    {
+      "county": "澎湖縣",
+      "average_aqi": 45.0,
       "station_count": 1,
-      "max_aqi": 42,
-      "min_aqi": 42
+      "max_aqi": 45,
+      "min_aqi": 45
+    },
+    {
+      "county": "連江縣",
+      "average_aqi": 40.0,
+      "station_count": 1,
+      "max_aqi": 40,
+      "min_aqi": 40
     },
     {
       "county": "宜蘭縣",
-      "average_aqi": 34.0,
+      "average_aqi": 34.5,
       "station_count": 2,
-      "max_aqi": 35,
-      "min_aqi": 33
-    },
-    {
-      "county": "花蓮縣",
-      "average_aqi": 27.0,
-      "station_count": 1,
-      "max_aqi": 27,
-      "min_aqi": 27
+      "max_aqi": 37,
+      "min_aqi": 32
     },
     {
       "county": "臺東縣",
-      "average_aqi": 26.0,
+      "average_aqi": 25.0,
       "station_count": 2,
       "max_aqi": 30,
-      "min_aqi": 22
+      "min_aqi": 20
+    },
+    {
+      "county": "花蓮縣",
+      "average_aqi": 25.0,
+      "station_count": 1,
+      "max_aqi": 25,
+      "min_aqi": 25
     }
   ]
 }
