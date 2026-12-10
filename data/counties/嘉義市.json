@@ -1,32 +1,32 @@
 {
   "county": "嘉義市",
-  "updated_at": "2026-12-11 00:09:09",
+  "updated_at": "2026-12-11 01:09:07",
   "stations": [
     {
       "site_id": "42",
       "site_name": "嘉義",
       "county": "嘉義市",
-      "aqi": 42,
+      "aqi": 37,
       "status": "良好",
       "pollutant": "",
       "pm2_5": "5",
-      "pm2_5_avg": "10.5",
-      "pm10": "14",
-      "pm10_avg": "25",
+      "pm2_5_avg": "9.2",
+      "pm10": "12",
+      "pm10_avg": "22",
       "o3": "11",
-      "o3_8hr": "9",
-      "co": "0.27",
+      "o3_8hr": "7",
+      "co": "0.26",
       "co_8hr": "0.3",
-      "so2": "3.4",
+      "so2": "3.6",
       "so2_avg": "2",
       "no2": "11",
       "no": "1.8",
-      "nox": "13.7",
-      "wind_speed": "2.6",
-      "wind_direc": "356",
+      "nox": "13.1",
+      "wind_speed": "1.9",
+      "wind_direc": "2",
       "longitude": "120.44125",
       "latitude": "23.464779",
-      "publish_time": "2026/12/11 00:00:00"
+      "publish_time": "2026/12/11 01:00:00"
     }
   ]
 }
