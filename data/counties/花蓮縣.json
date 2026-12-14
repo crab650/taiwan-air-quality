@@ -1,20 +1,20 @@
 {
   "county": "花蓮縣",
-  "updated_at": "2026-12-14 13:09:09",
+  "updated_at": "2026-12-14 14:09:09",
   "stations": [
     {
       "site_id": "63",
       "site_name": "花蓮",
       "county": "花蓮縣",
-      "aqi": 40,
+      "aqi": 38,
       "status": "良好",
       "pollutant": "",
-      "pm2_5": "9",
-      "pm2_5_avg": "6.9",
-      "pm10": "29",
-      "pm10_avg": "24",
-      "o3": "",
-      "o3_8hr": "27",
+      "pm2_5": "10",
+      "pm2_5_avg": "7.3",
+      "pm10": "25",
+      "pm10_avg": "23",
+      "o3": "35",
+      "o3_8hr": "28",
       "co": "",
       "co_8hr": "0.2",
       "so2": "",
@@ -22,11 +22,11 @@
       "no2": "",
       "no": "",
       "nox": "",
-      "wind_speed": "3.4",
-      "wind_direc": "64",
+      "wind_speed": "3.2",
+      "wind_direc": "68",
       "longitude": "121.59977",
       "latitude": "23.971306",
-      "publish_time": "2026/12/14 13:00:00"
+      "publish_time": "2026/12/14 14:00:00"
     }
   ]
 }
