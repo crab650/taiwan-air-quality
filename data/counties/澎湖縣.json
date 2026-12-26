@@ -1,32 +1,32 @@
 {
   "county": "澎湖縣",
-  "updated_at": "2026-12-26 17:09:10",
+  "updated_at": "2026-12-26 18:09:10",
   "stations": [
     {
       "site_id": "78",
       "site_name": "馬公",
       "county": "澎湖縣",
-      "aqi": 117,
+      "aqi": 119,
       "status": "對敏感族群不健康",
       "pollutant": "細懸浮微粒",
-      "pm2_5": "51",
-      "pm2_5_avg": "37.2",
+      "pm2_5": "36",
+      "pm2_5_avg": "37.9",
       "pm10": "53",
       "pm10_avg": "53",
       "o3": "44",
-      "o3_8hr": "43",
-      "co": "0.31",
+      "o3_8hr": "44",
+      "co": "0.3",
       "co_8hr": "0.3",
-      "so2": "1",
+      "so2": "0.8",
       "so2_avg": "",
       "no2": "4",
       "no": "1",
       "nox": "5",
-      "wind_speed": "8.5",
-      "wind_direc": "31",
+      "wind_speed": "7.9",
+      "wind_direc": "26",
       "longitude": "119.566154",
       "latitude": "23.56903",
-      "publish_time": "2026/12/26 17:00:00"
+      "publish_time": "2026/12/26 18:00:00"
     }
   ]
 }
