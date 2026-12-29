@@ -1,32 +1,32 @@
 {
   "county": "基隆市",
-  "updated_at": "2026-12-29 14:09:10",
+  "updated_at": "2026-12-29 15:09:10",
   "stations": [
     {
       "site_id": "1",
       "site_name": "基隆",
       "county": "基隆市",
-      "aqi": 18,
+      "aqi": 21,
       "status": "良好",
       "pollutant": "",
       "pm2_5": "7",
-      "pm2_5_avg": "4.5",
+      "pm2_5_avg": "5.3",
       "pm10": "10",
       "pm10_avg": "8",
-      "o3": "3",
-      "o3_8hr": "11",
-      "co": "0.69",
+      "o3": "16",
+      "o3_8hr": "12",
+      "co": "0.44",
       "co_8hr": "0.5",
-      "so2": "1.5",
+      "so2": "1.2",
       "so2_avg": "1",
       "no2": "",
       "no": "",
       "nox": "",
-      "wind_speed": "0.2",
-      "wind_direc": "294",
+      "wind_speed": "2",
+      "wind_direc": "95",
       "longitude": "121.760056",
       "latitude": "25.129168",
-      "publish_time": "2026/12/29 14:00:00"
+      "publish_time": "2026/12/29 15:00:00"
     }
   ]
 }
